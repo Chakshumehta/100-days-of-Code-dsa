@@ -24,3 +24,4 @@ struct TreeNode* insertIntoBST(struct TreeNode* root, int val) {
     return root;
 }
 // session 2
+// session 3
